@@ -1,11 +1,19 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Vela</title>
     <sparkle:bundleIdentifier>com.vela.dock</sparkle:bundleIdentifier>
+    <item>
+      <title>Vela 1.1.37</title>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">修复 App 只剩菜单栏时再次点击图标却隐藏应用的问题。已最小化的窗口仍可恢复，点击偏好保持不变。部分仅在菜单栏运行的 App 需从自身菜单打开主窗口。分享版已清理本机编译路径。</description>
+      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.37/Vela-1.1.37-43-arm64.zip" length="5685252" type="application/octet-stream" sparkle:edSignature="6VpvMMiCpIXyviRge7NvwxDK50zg4edLKO41lMPUloV76NxA0geRtSR9JUHUziNOcJggnT84reL+00GkU3E2AQ=="></enclosure>
+    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fT2WwesYUWSotpk9ViqrroL0AqYP4kb437AyGFBeNOu0+BKnsXmsC+axiJvvgv3063TUle7BxUR59ksLmOhbCg==
-length: 505
+edSignature: fGocN5kNXc03ZSdNNuI+CNh6Zd+rjbvDMLB4uDWOY82yKBSK0pKJ8hNx7QXJwgXx26ZasgX6ZQJ+BmiSKM41CA==
+length: 1349
 -->
