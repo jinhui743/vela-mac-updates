@@ -5,19 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Vela</title>
     <sparkle:bundleIdentifier>com.vela.dock</sparkle:bundleIdentifier>
     <item>
-      <title>Vela 1.1.40</title>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>1.1.40</sparkle:shortVersionString>
+      <title>Vela 1.1.41</title>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.1.41</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Vela 1.1.40 · Apple 芯片 Mac
+      <description sparkle:format="plain-text">Vela 1.1.41 · Apple 芯片 Mac
 
-• Codex 任务仍在执行时，蓝色运行框会保留，即使日志一段时间没有更新。任务完成或取消后，蓝框才会清除。
-• 重新打开的旧对话也能触发橙色待回复提示。答复后如果任务仍在执行，恢复蓝色。
-• 切到其他 App 时，每个待回复问题只提醒一次。点击 macOS 通知可回到原对话，答复后清除提醒。</description>
-      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.40/Vela-1.1.40-46-arm64.zip" length="5804735" type="application/octet-stream" sparkle:edSignature="rkUygYzXp7NnRXn1o7m6PsfQnwSbed9QZ+LJ6EcRHGoPZYkAIUcQ2LHw6QTRspY4rm6v4crUvrvzFRbo1jkUDA=="></enclosure>
+• 修复在 Vela 浮窗里点 Antigravity 的会话后，窗口没有跳到对应对话的问题。Vela 现在会按会话 ID 匹配 Antigravity 窗口里的入口并打开。</description>
+      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.41/Vela-1.1.41-47-arm64.zip" length="5813976" type="application/octet-stream" sparkle:edSignature="vE5DPiS7O0XulVlaHTIGHFEmIZdZK2B1L39dQwEBy3Sft7O96OyyLLGJHQQzZ4tan/K0LqzZnZEEHTvUbBpwDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PrS1JojCdaTubw8iSQVk/j9xvz66Rg5TiSyh3t/nk9avvOY+YsFyrn/jaSOSG6+wxAhNOknzD3YMXvCCaj6FCw==
-length: 1530
+edSignature: nqcjaO19yfArrIiAM0nxYGfntkr7MuLaYrU4TDgjdbHQkzO2O6BCEsPoW8kJFcNWLF0QUJfBPDtUZ/2NF0GPDA==
+length: 1312
 -->
