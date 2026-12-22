@@ -5,17 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Vela</title>
     <sparkle:bundleIdentifier>com.vela.dock</sparkle:bundleIdentifier>
     <item>
-      <title>Vela 1.1.41</title>
-      <sparkle:version>47</sparkle:version>
-      <sparkle:shortVersionString>1.1.41</sparkle:shortVersionString>
+      <title>Vela 1.1.42</title>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>1.1.42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Vela 1.1.41 · Apple 芯片 Mac
-
-• 修复在 Vela 浮窗里点 Antigravity 的会话后，窗口没有跳到对应对话的问题。Vela 现在会按会话 ID 匹配 Antigravity 窗口里的入口并打开。</description>
-      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.41/Vela-1.1.41-47-arm64.zip" length="5813976" type="application/octet-stream" sparkle:edSignature="vE5DPiS7O0XulVlaHTIGHFEmIZdZK2B1L39dQwEBy3Sft7O96OyyLLGJHQQzZ4tan/K0LqzZnZEEHTvUbBpwDg=="></enclosure>
+      <description sparkle:format="plain-text">修复 Antigravity 旧对话跳转。
+从 Vela 的「项目与对话」点击旧对话时，Antigravity 会恢复最小化的窗口，并在需要时展开项目左栏，打开所选对话。</description>
+      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.42/Vela-1.1.42-48-arm64.zip" length="5822706" type="application/octet-stream" sparkle:edSignature="ju7Ac+lxYhD92Szvwn2bGcE9kv0BkI47zanH2vdae9iJ8MztVLE9S/QJRrDzAYaLF9aYiSZUswAnLXB08okyAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nqcjaO19yfArrIiAM0nxYGfntkr7MuLaYrU4TDgjdbHQkzO2O6BCEsPoW8kJFcNWLF0QUJfBPDtUZ/2NF0GPDA==
-length: 1312
+edSignature: NbQjrOftaq2CxsVmOu3MOvZ6MiYbxLvc/0TtGttEsue7A+cbqKOHgTP4PKiLhg1oNH3xw4u1xAEz+YmBL8mlCQ==
+length: 1293
 -->
