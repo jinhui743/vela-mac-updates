@@ -5,15 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Vela</title>
     <sparkle:bundleIdentifier>com.vela.dock</sparkle:bundleIdentifier>
     <item>
-      <title>Vela 1.1.37</title>
-      <sparkle:version>43</sparkle:version>
-      <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
+      <title>Vela 1.1.38</title>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.1.38</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">修复 App 只剩菜单栏时再次点击图标却隐藏应用的问题。已最小化的窗口仍可恢复，点击偏好保持不变。部分仅在菜单栏运行的 App 需从自身菜单打开主窗口。分享版已清理本机编译路径。</description>
-      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.37/Vela-1.1.37-43-arm64.zip" length="5685252" type="application/octet-stream" sparkle:edSignature="6VpvMMiCpIXyviRge7NvwxDK50zg4edLKO41lMPUloV76NxA0geRtSR9JUHUziNOcJggnT84reL+00GkU3E2AQ=="></enclosure>
+      <description sparkle:format="plain-text">Vela 1.1.38 · Apple 芯片 Mac
+
+• 点击 Codex 图标上的绿色勾，直接查看已完成未读的对话。
+• Codex 需要回复时，Dock 显示橙色提示。点击可回到对话，多条待处理时会先列出清单。
+• Codex 和 Antigravity 的项目浮窗支持右键编辑显示名称，或恢复原名称。</description>
+      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.38/Vela-1.1.38-44-arm64.zip" length="5752847" type="application/octet-stream" sparkle:edSignature="5ZR6uZcb/oph2DE4iiFSHXTrfW3+t4B+yPKl2KMaWHvjp3tJBjqTLXs72Br4yONehKGhr6KRVvAfKu0vTl3tCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fGocN5kNXc03ZSdNNuI+CNh6Zd+rjbvDMLB4uDWOY82yKBSK0pKJ8hNx7QXJwgXx26ZasgX6ZQJ+BmiSKM41CA==
-length: 1349
+edSignature: BV1Rd76J+Xj+UN2+PShSFELlLNGDlBsZdttA/vg6VUvrOX2hDi9agJ1u0W082GSE0vGelb1yWkTcjzo80TeYBA==
+length: 1429
 -->
