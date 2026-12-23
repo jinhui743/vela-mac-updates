@@ -5,21 +5,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Vela</title>
     <sparkle:bundleIdentifier>com.vela.dock</sparkle:bundleIdentifier>
     <item>
-      <title>Vela 1.1.44</title>
-      <sparkle:version>50</sparkle:version>
-      <sparkle:shortVersionString>1.1.44</sparkle:shortVersionString>
+      <title>Vela 1.1.46</title>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>1.1.46</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Chrome 原生标签组
-• 从 Vela 打开整组时，Chrome 恢复原有的标签组，保留名称、颜色和折叠功能。已打开的组会直接切回。
-• 从浮窗点组内网页时，Chrome 跳到对应组里的标签。
-• Chrome 图标的右键菜单新增「标签页与分组」。
+      <description sparkle:format="plain-text">## Vela 1.1.46
 
-Antigravity 多窗口
-• 两个项目窗口同时打开时，从 Vela 点旧对话会恢复对应的项目窗口，另一个项目继续显示原有会话。</description>
-      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.44/Vela-1.1.44-50-arm64.zip" length="5855403" type="application/octet-stream" sparkle:edSignature="2vnk2W6k9kBGbU6DG3nS8EnNXWJ80CpVV2b2MqKVWSes6pLhRJaAs/huPVMIkOL+jcNj1nmR3prFmYoWM89+DQ=="></enclosure>
+- 按 Control + Shift + E 打开 Emoji 面板。支持简体中文、繁体中文、英文和马来文离线搜索。
+- 用星标或 Command + D 把喜欢的 Emoji 加入「我的常用」。选「自定义」可添加自己的符号组合、改名和调整顺序。
+- 已安装 Vela 的老师可在 Mac 顶部菜单栏点 Vela →「检查更新…」，然后选择安装并重新打开。
+
+### 第一次下载
+
+适用于 Apple 芯片 Mac（M 系列），需要 macOS 14 或更新版本。请往下找到 Assets，下载 Vela-1.1.46-52-arm64.zip。解压后，将 Vela 拖到「应用程序」，再从那里打开。无需 GitHub 账号。
+
+此个人分享版使用本地签名，尚未经 Apple 公证。若 macOS 提示无法验证开发者，请先确认下载来源，再参考 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。</description>
+      <enclosure url="https://github.com/jinhui743/vela-mac-updates/releases/download/v1.1.46/Vela-1.1.46-52-arm64.zip" length="6188863" type="application/octet-stream" sparkle:edSignature="tpO1oL6MGSEHdVOeWXyodrMIp+U1Hm7VbM+tlAhEJ1GsfHjqsfLazMPzU+YgCYmt3KcI255qCjv19ttKtf+8AA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qsR5oRodpeHGbG51YhyEIS7de55JOBVhtlpO5LEEzqCTGbUyvtyChbq7l2poo1o0qLAIqtWIGVOBe1NrWmEXCg==
-length: 1560
+edSignature: BuHDa+LJ6EgTs7uNLumZRCnZqrk4Sjl4Id3wKKxknXw/dDp2EA6rYW/6PMBL8SpMSVAPKKLsfWGxu9Tok8feCg==
+length: 1986
 -->
